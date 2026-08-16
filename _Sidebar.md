@@ -1,8 +1,9 @@
 #### Visión del proyecto
 * [Visión Proyecto](Visión-Proyecto)
+* [Acuerdos de Grupo](Acuerdos-de-grupo)
 -----------
 #### Requerimientos
-* [Acuerdos de Grupo](Acuerdos-de-grupo)
+
 -----------
 #### Arquitectura del sistema
 * [Modelo Conceptual](Modelo-Conceptual)
